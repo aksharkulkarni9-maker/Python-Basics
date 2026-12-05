@@ -8,6 +8,9 @@ A basic command-line calculator.
 python calculator.py
 ```
 Requirements:
-On Windows: Download Python: https://www.python.org/
+
+Download Python.
+
+On Windows: https://www.python.org/
 
 On macOS and Linux: Already downloaded; if not download it from: https://www.python.org/
